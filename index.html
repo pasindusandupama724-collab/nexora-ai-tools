@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nexora AI Tools - Free AI-powered productivity tools for writing, summarizing, ideas and prompts.">
+<title>Nexora AI Tools — Free AI Tools</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#"><span class="logo">N</span> Nexora <b>AI</b></a>
+  <nav><a href="#tools">Tools</a><a href="#about">About</a></nav>
+  <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">☾</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="badge">⚡ Free AI Productivity Tools</div>
+  <h1>Create more.<br><span>In less time.</span></h1>
+  <p>Simple, fast and free tools for writing, ideas, summaries and prompts.</p>
+  <a href="#tools" class="primary">Explore Free Tools →</a>
+</section>
+
+<section id="tools" class="section">
+  <div class="section-head"><div><p class="eyebrow">TOOLS</p><h2>Popular AI Tools</h2></div>
+  <input id="search" class="search" placeholder="🔎 Search tools..." aria-label="Search tools"></div>
+  <div class="grid" id="toolGrid"></div>
+</section>
+
+<section id="about" class="about">
+  <div><p class="eyebrow">NEXORA AI</p><h2>Useful tools, without the complexity.</h2></div>
+  <p>Nexora AI Tools is a simple collection of free productivity utilities. This starter version runs directly in your browser. Connect an AI API later to turn the generators into true AI-powered tools.</p>
+</section>
+</main>
+
+<footer><span>© 2026 Nexora AI Tools</span><span><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Contact</a></span></footer>
+
+<div class="modal hidden" id="modal">
+  <div class="modal-card">
+    <button class="close" id="close">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
